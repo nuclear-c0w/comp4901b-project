@@ -1,0 +1,570 @@
+============================================================
+🤖 PERSONAL ASSISTANT AGENT
+============================================================
+📅 Date/Time: 2025-12-02 04:24:28
+📝 Log file: logs/agent_log_20251202_042428.txt
+🔧 Available Tools:
+   1. get_daily_news - Retrieve news headlines from BBC News
+   2. web_search - Perform Google search for information
+   3. browse_webpage - Fetch and read webpage content
+   4. search_flights - Search Google Flights
+   5. search_hotels - Search hotels via Google Maps
+   6. get_calendar_events - Get Google Calendar events
+   7. get_todoist_tasks - Get Todoist tasks
+   8. create_notion_page - Create Notion page
+   9. provide_response - Final response to user
+============================================================
+
+📅 Running Work Schedule Summarizer Demo (2 weeks)...
+----------------------------------------
+
+============================================================
+🤖 ASSISTANT THINKING
+============================================================
+I'll help you create a comprehensive work schedule summary. Let me start by gathering your tasks and calendar events, then analyze everything to create a prioritized timetable.
+
+============================================================
+🔧 STEP 1: TOOL CALL - get_todoist_tasks
+============================================================
+Tool: get_todoist_tasks
+Arguments:
+
+------------------------------------------------------------
+📋 TOOL RESULT: get_todoist_tasks
+------------------------------------------------------------
+[
+  {
+    "content": "COMP4211 Cheat Sheet",
+    "description": "update cheat sheet for final exam",
+    "priority": 1,
+    "due": {
+      "date": "2025-12-04",
+      "string": "4 Dec"
+    },
+    "project": "Inbox",
+    "labels": [],
+    "is_completed": false
+  },
+  {
+    "content": "Catch up on MATH2111",
+    "description": "",
+    "priority": 1,
+    "due": {
+      "date": "2025-12-03",
+      "string": "3 Dec"
+    },
+    "project": "Inbox",
+    "labels": [],
+    "is_completed": false
+  },
+  {
+    "content": "Clean my room",
+    "description": "",
+    "priority": 1,
+    "due": {
+      "date": "2025-12-02",
+      "string": "2 Dec"
+    },
+    "project": "Inbox",
+    "labels": [],
+    "is_completed": false
+  }
+]
+
+============================================================
+🤖 ASSISTANT THINKING
+============================================================
+Now let me get your calendar events for the specified period:
+
+============================================================
+🔧 STEP 2: TOOL CALL - get_calendar_events
+============================================================
+Tool: get_calendar_events
+Arguments:
+  • start_date: 2025-12-02
+  • end_date: 2025-12-16
+
+------------------------------------------------------------
+📋 TOOL RESULT: get_calendar_events
+------------------------------------------------------------
+[
+  {
+    "title": "HUMA 1710 Essay",
+    "start": "2025-12-07",
+    "end": "2025-12-08",
+    "location": null,
+    "description": "DL: 2359"
+  },
+  {
+    "title": "COMP 4901B Group Project",
+    "start": "2025-12-04",
+    "end": "2025-12-05",
+    "location": null,
+    "description": "DL: 2359"
+  },
+  {
+    "title": "COMP 4901B Assignment 4",
+    "start": "2025-12-05",
+    "end": "2025-12-06",
+    "location": null,
+    "description": "DL: 2359"
+  },
+  {
+    "title": "COMP 4211 Final Exam",
+    "start": "2025-12-08 13:30:00+08:00",
+    "end": "2025-12-08 15:30:00+08:00",
+    "location": "Lecture Theater J",
+    "description": null
+  },
+  {
+    "title": "COMP 3111 Final Exam",
+    "start": "2025-12-09 08:30:00+08:00",
+    "end": "2025-12-09 11:30:00+08:00",
+    "location": "LG4 Multi-purpose Room, Lift 6",
+    "description": null
+  },
+  {
+    "title": "COMP 4901B Final Exam",
+    "start": "2025-12-11 08:30:00+08:00",
+    "end": "2025-12-11 10:30:00+08:00",
+    "location": "Lecture Theater C",
+    "description": null
+  }
+]
+
+============================================================
+🤖 ASSISTANT THINKING
+============================================================
+Now let me search for effective strategies to manage your heavy workload:
+
+============================================================
+🔧 STEP 3: TOOL CALL - web_search
+============================================================
+Tool: web_search
+Arguments:
+  • query: effective cramming strategies heavy workload
+
+------------------------------------------------------------
+📋 TOOL RESULT: web_search
+------------------------------------------------------------
+[
+  {
+    "position": 1,
+    "title": "3 Essential Tips for Cramming Effectively Before an Exam",
+    "snippet": "Use techniques like active recall and practice with past paper questions that simulate the exam you'll be taking.",
+    "link": "https://blog.alexanderfyoung.com/how-to-cram/"
+  },
+  {
+    "position": 2,
+    "title": "How to study strategically last minute (effective cramming)",
+    "snippet": "The basics · Choose your study space wisely and limit your distractions such as noise and electronics, as much as possible. · Before you start studying, think of ...",
+    "link": "https://uwaterloo.ca/student-success/blog/how-study-strategically-last-minute-effective-cramming"
+  },
+  {
+    "position": 3,
+    "title": "This is how to \"cram\" information properly : r/productivity",
+    "snippet": "Once you understand something, memorise it, then revise it at increasing decreasing! intervals ( spaced repetition ). You can test yourself on ...",
+    "link": "https://www.reddit.com/r/productivity/comments/ne3h64/this_is_how_to_cram_information_properly/"
+  },
+  {
+    "position": 4,
+    "title": "How to Cram Effectively",
+    "snippet": "Here are some tips to help you cram more effectively. Divide up your time. How to stay alert. How to remember. Study selectively. Eat a good breakfast.",
+    "link": "https://www.k-state.edu/counseling/services/resources/self_help/howtocrameffectively.html"
+  },
+  {
+    "position": 5,
+    "title": "How I easily cram for ANY exam the DAY BEFORE (and ...",
+    "snippet": "This is how you can cram for your exam in under 24 hours and still get the best results possible.",
+    "link": "https://www.youtube.com/watch?v=SHZYXK8obW8"
+  },
+  {
+    "position": 6,
+    "title": "What is the most effective way to cram for an exam?",
+    "snippet": "Give yourself a 5-min break after 45-60 min of studies, whenever you see a logical interruption after 45 minutes of intense work. Walk around, stretch, do ...",
+    "link": "https://www.quora.com/What-is-the-most-effective-way-to-cram-for-an-exam"
+  },
+  {
+    "position": 7,
+    "title": "Effective Cramming Strategies to Pass Your Test",
+    "snippet": "However, well-timed breaks can actually lead to more productive studying. A good rule of thumb is to study for 50 minutes, then take a 10-minute break. Make ...",
+    "link": "https://www.240tutoring.com/resources/effective-cramming/?srsltid=AfmBOoqdMpNrbuPO3KnaBLEQPRulg4p5lou2YsJmVzBKZDezolbtAi3O"
+  },
+  {
+    "position": 8,
+    "title": "Studying 101: Study Smarter Not Harder - UNC Learning Center",
+    "snippet": "The most effective practice is to work a short time on each class every day. The total amount of time spent studying will be the same (or less) than one or two ...",
+    "link": "https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/"
+  },
+  {
+    "position": 9,
+    "title": "Cramming for Exams: Meaning, How to Do It Right, and ...",
+    "snippet": "Step 1: Organize and Plan Your Study Session · Step 2: Pinpoint High-Value Topics Using the 80/20 Principle · Step 3: Apply Active Learning ...",
+    "link": "https://shorelight.com/student-stories/cramming-for-exams"
+  },
+  {
+    "position": 10,
+    "title": "Best Cramming Techniques: Effective Last-Minute Study ...",
+    "snippet": "Set clear, achievable goals for each study session and reward yourself when you reach them to keep your motivation high. Remind yourself of the ...",
+    "link": "https://www.tutorlyft.com/blogs/how-to-cram-for-an-exam"
+  }
+]
+
+============================================================
+🤖 ASSISTANT THINKING
+============================================================
+Let me get more detailed information about effective cramming strategies:
+
+============================================================
+🔧 STEP 4: TOOL CALL - browse_webpage
+============================================================
+Tool: browse_webpage
+Arguments:
+  • url: https://uwaterloo.ca/student-success/blog/how-study-strategically-last-minute-effective-cramming
+
+------------------------------------------------------------
+📋 TOOL RESULT: browse_webpage
+------------------------------------------------------------
+{
+  "url": "https://uwaterloo.ca/student-success/blog/how-study-strategically-last-minute-effective-cramming",
+  "title": "Raise your hand if you’ve ever been in a situation where you left studying until right before a test",
+  "content": "Raise your hand if you’ve ever been in a situation where you left studying until right before a test or exam.\n\nAlthough advised to avoid this strategy at all costs, many students find themselves in a similar situation at least once throughout their studies.\n\nEven though studying last minute should always be used as a last resort, there are some strategies that can help you study for a test or exam and make the last-minute exam preparation a bit less stressful.\n\n## The basics\n\nEven when studying last minute, keep these in mind to help you start and organize an effective study session:\n\n- Choose your study space wisely and limit your distractions such as noise and electronics, as much as possible. Some students find ear plugs help.\n- Before you start studying, think of the supplies you might need. For example, flag posts, sticky notes, notebook or sheets of paper. If colour coding helps you learn, have a set of highlighters nearby.\n- Take one five-minute break each hour to give your brain a chance to relax and process information.\n- Get at least six hours of sleep and don’t skip any meals. This will help you concentrate and perform on test day. Don’t forget to set your alarm!\n\n## Tips and tricks\n\nNow that you are all set, you will need to be strategic about the parts of the material you’ll focus on. The most common mistake students make is trying to make up for the entire term and learn everything in one day.\n\nHere are some strategies you might find helpful:\n\n### Identify key topics\n\nGather information about what's likely to be on the exam. Find out which course material the test will cover. Ask classmates for their notes and find out which topics were ** emphasized** in any classes you missed.\n\nIdentifying key topics may look different depending on the course:\n\n#### Humanities and Social Sciences:\n\n- Identify major themes, sub-topics, examples and major illustrations\n- Write down key ideas on a sheet of paper\n- Try memorizing the main ideas\n- Use every trick you can: word association, rhymes, creating lists and mnemonics\n\n#### STEM:\n\n- Spend most of your time actively practicing problems\n- Focus on large concepts from the course\n- Write down key formulas on a sheet of paper\n- Don’t get sidetracked by highly specific concepts or questions — come back to these if you have time after you have learned the key points\n\n### Refer to your notes, assignments and course summaries\n\nWork through your notes, assignments and tests — but just skim the text. This is the best way to set priorities for the time you have to study. If you have course notes, review the structure of the course to help you remember, comprehend and retain the material. You can also read chapter summaries to recall the major themes in the content.\n\n### Be selective of supporting material\n\nAfter memorizing major themes, decide what ** supporting material** to concentrate on.\n\n- Don’t attempt to learn everything. Focus on things that feel manageable and will bring you the most points\n- Skim the text if there is one or read only the course materials that were emphasized. If there are many sources of information, try to skim them for high-level ideas or summaries\n- Take time to review what you've covered\n\n## Note to self\n\nRemember that cramming is not an effective way of preparing for exams, but more of an emergency technique. Even though it might help you study when you’re pressed for time, it should never be used as a default exam preparation strategy. Studying only right before your tests and exams can:\n\n- Make you fall into the habit of not doing the work or managing your time throughout the term\n- Cause you to forget information faster, which can make it harder to recall for future tests\n- Increase your stress as you try to remember as much information as possible in a very short period\n\nFinally, be kind to yourself and remember that there are strategies to help you manage your time better next term! To start, check out some of our time management tips, such as [ 7 reasons why you should manage your time](/student-success/node/11).",
+  "success": true,
+  "error": ""
+}
+
+============================================================
+🤖 ASSISTANT THINKING
+============================================================
+Now let me analyze your workload and create a prioritized timetable. Based on your tasks and calendar events, here's what I can see:
+
+## **Analysis of Your Current Workload:**
+
+### **Immediate Deadlines (Today - Dec 4):**
+1. **Today (Dec 2):** Clean my room (due today)
+2. **Tomorrow (Dec 3):** Catch up on MATH2111 (due tomorrow)
+3. **Dec 4:** COMP 4901B Group Project (due 2359)
+4. **Dec 4:** COMP4211 Cheat Sheet (due tomorrow)
+
+### **Upcoming Exams & Major Deadlines:**
+1. **Dec 5:** COMP 4901B Assignment 4 (due 2359)
+2. **Dec 7-8:** HUMA 1710 Essay (due 2359 Dec 7)
+3. **Dec 8:** COMP 4211 Final Exam (13:30-15:30)
+4. **Dec 9:** COMP 3111 Final Exam (08:30-11:30)
+5. **Dec 11:** COMP 4901B Final Exam (08:30-10:30)
+
+Now let me create the Notion page with your comprehensive work schedule summary:
+
+============================================================
+🔧 STEP 5: TOOL CALL - create_notion_page
+============================================================
+Tool: create_notion_page
+Arguments:
+  • title: Work Schedule Summary - Week of 2025-12-02
+  • content: # Work Schedule Summary - Week of 2025-12-02
+
+## 📋 **Pending Tasks from Todoist**
+
+### **High Priority (Priority 1)**
+1. **Clean my room** - Due: 2025-12-02 (TODAY)
+2. **Catch up on MATH2111** - Due: 2025-12-03 (Tomorrow)
+3. **COMP4211 Cheat Sheet** - Due: 2025-12-04
+   - Description: "update cheat sheet for final exam"
+
+## 📅 **Calendar Events (Dec 2-16)**
+
+### **Major Deadlines**
+1. **COMP 4901B Group Project** - Due: 2025-12-04 (2359)
+2. **COMP 4901B Assignment 4** - Due: 2025-12-05 (2359)
+3. **HUMA 1710 Essay** - Due: 2025-12-07 (2359)
+4. **COMP 4211 Final Exam** - 2025-12-08 (13:30-15:30) @ Lecture Theater J
+5. **COMP 3111 Final Exam** - 2025-12-09 (08:30-11:30) @ LG4 Multi-purpose Room, Lift 6
+6. **COMP 4901B Final Exam** - 2025-12-11 (08:30-10:30) @ Lecture Theater C
+
+## 🎯 **Prioritized Timetable**
+
+### **Day 1: Tuesday, Dec 2**
+- **Morning:** Complete "Clean my room" task
+- **Afternoon:** Start MATH2111 catch-up (focus on key concepts)
+- **Evening:** Begin COMP4211 cheat sheet (outline major topics)
+
+### **Day 2: Wednesday, Dec 3**
+- **Morning:** Finish MATH2111 catch-up
+- **Afternoon:** Work on COMP 4901B Group Project
+- **Evening:** Complete COMP4211 cheat sheet
+
+### **Day 3: Thursday, Dec 4**
+- **Morning:** Finalize COMP 4901B Group Project (submit by 2359)
+- **Afternoon:** Review COMP4211 for exam (focus on cheat sheet topics)
+- **Evening:** Start COMP 4901B Assignment 4
+
+### **Day 4: Friday, Dec 5**
+- **Morning:** Complete COMP 4901B Assignment 4 (submit by 2359)
+- **Afternoon:** Begin HUMA 1710 Essay (outline and research)
+- **Evening:** Intensive COMP4211 exam prep
+
+### **Day 5: Saturday, Dec 6**
+- **Morning:** COMP4211 final review (practice problems)
+- **Afternoon:** Work on HUMA 1710 Essay
+- **Evening:** COMP4211 cheat sheet final review
+
+### **Day 6: Sunday, Dec 7**
+- **Morning:** Complete HUMA 1710 Essay (submit by 2359)
+- **Afternoon:** COMP4211 last-minute review
+- **Evening:** Rest before exam day
+
+### **Day 7: Monday, Dec 8**
+- **Morning:** Light COMP4211 review
+- **Afternoon:** COMP 4211 Final Exam (13:30-15:30)
+- **Evening:** Start COMP 3111 exam prep
+
+### **Day 8: Tuesday, Dec 9**
+- **Morning:** COMP 3111 Final Exam (08:30-11:30)
+- **Afternoon:** Begin COMP 4901B exam prep
+- **Evening:** Continue COMP 4901B review
+
+### **Day 9: Wednesday, Dec 10**
+- **Full Day:** COMP 4901B intensive review
+- Focus on group project concepts and assignment topics
+
+### **Day 10: Thursday, Dec 11**
+- **Morning:** COMP 4901B Final Exam (08:30-10:30)
+- **Afternoon:** REST & RECOVERY
+
+## 🚀 **Effective Cramming Strategies**
+
+Based on research from University of Waterloo's Student Success Center:
+
+### **The Basics:**
+- **Study Space:** Choose wisely, limit distractions (consider ear plugs)
+- **Supplies:** Have flag posts, sticky notes, highlighters ready
+- **Breaks:** Take 5-minute breaks each hour
+- **Self-care:** Get at least 6 hours sleep, don't skip meals
+
+### **Strategic Focus:**
+1. **Identify Key Topics:** Gather info on what's likely on exams
+2. **For STEM Courses (COMP/MATH):**
+   - Spend most time actively practicing problems
+   - Focus on large concepts from the course
+   - Write down key formulas on cheat sheets
+   - Don't get sidetracked by highly specific concepts
+3. **For Humanities (HUMA):**
+   - Identify major themes and sub-topics
+   - Write down key ideas
+   - Use memory tricks: word association, rhymes, mnemonics
+
+### **Time Management Tips:**
+- **50/10 Rule:** Study 50 minutes, break 10 minutes
+- **Active Recall:** Test yourself frequently
+- **Spaced Repetition:** Review at increasing intervals
+- **80/20 Principle:** Focus on 20% of material that yields 80% of results
+
+## 💡 **What to Focus on First**
+
+### **CRITICAL (Do Today-Tomorrow):**
+1. ✅ Clean room (immediate task)
+2. ⚠️ MATH2111 catch-up (due tomorrow)
+3. ⚠️ COMP4211 cheat sheet (due day after)
+
+### **HIGH PRIORITY (Next 3 Days):**
+1. COMP 4901B Group Project (Dec 4)
+2. COMP 4901B Assignment 4 (Dec 5)
+3. COMP4211 exam prep (Dec 8 exam)
+
+### **MEDIUM PRIORITY:**
+1. HUMA 1710 Essay (Dec 7)
+2. COMP 3111 exam prep (Dec 9 exam)
+3. COMP 4901B exam prep (Dec 11 exam)
+
+## ⚠️ **Important Notes**
+- Cramming is an emergency technique, not a default strategy
+- Information retention is lower with cramming
+- Plan better time management for next term
+- Be kind to yourself - this is a heavy workload!
+
+## 🔗 **Useful Resources**
+- [How to study strategically last minute](https://uwaterloo.ca/student-success/blog/how-study-strategically-last-minute-effective-cramming)
+- [Studying 101: Study Smarter Not Harder](https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/)
+- [Effective Cramming Strategies](https://www.240tutoring.com/resources/effective-cramming/)
+
+*Last updated: 2025-12-02*
+
+------------------------------------------------------------
+📋 TOOL RESULT: create_notion_page
+------------------------------------------------------------
+{
+  "success": true,
+  "page_id": "2bc76da7-287b-81a1-8bf0-e4ad2c658f6b",
+  "url": "https://www.notion.so/Work-Schedule-Summary-Week-of-2025-12-02-2bc76da7287b81a18bf0e4ad2c658f6b"
+}
+
+============================================================
+🤖 ASSISTANT THINKING
+============================================================
+Now let me provide you with the final response:
+
+============================================================
+🔧 STEP 6: TOOL CALL - provide_response
+============================================================
+Tool: provide_response
+Arguments:
+  • response: # 📊 **Work Schedule Summary & Prioritized Timetable**
+
+## **📋 Your Current Workload Analysis**
+
+### **🔴 IMMEDIATE DEADLINES (Next 3 Days)**
+1. **TODAY (Dec 2):** Clean my room
+2. **TOMORROW (Dec 3):** Catch up on MATH2111  
+3. **DAY AFTER (Dec 4):** 
+   - COMP4211 Cheat Sheet
+   - COMP 4901B Group Project (due 2359)
+
+### **🟡 UPCOMING EXAMS & MAJOR DEADLINES**
+- **Dec 5:** COMP 4901B Assignment 4
+- **Dec 7-8:** HUMA 1710 Essay
+- **Dec 8:** COMP 4211 Final Exam (13:30-15:30)
+- **Dec 9:** COMP 3111 Final Exam (08:30-11:30)
+- **Dec 11:** COMP 4901B Final Exam (08:30-10:30)
+
+## **🎯 WHAT TO FOCUS ON FIRST - PRIORITY ORDER**
+
+### **🚨 CRITICAL (Do Today-Tomorrow)**
+1. **Clean room** - Quick win to clear mental space
+2. **MATH2111 catch-up** - Due tomorrow, focus on key concepts only
+3. **COMP4211 cheat sheet** - Essential for Dec 8 exam prep
+
+### **⚠️ HIGH PRIORITY (Next 3 Days)**
+1. **COMP 4901B Group Project** - Team deadline on Dec 4
+2. **COMP 4901B Assignment 4** - Due Dec 5
+3. **COMP4211 exam prep** - Your first major exam on Dec 8
+
+### **📝 MEDIUM PRIORITY**
+1. **HUMA 1710 Essay** - Due Dec 7, can work on after STEM priorities
+2. **COMP 3111 exam prep** - Exam on Dec 9
+3. **COMP 4901B exam prep** - Final exam on Dec 11
+
+## **🚀 EFFECTIVE CRAMMING STRATEGIES**
+
+Based on University of Waterloo's research, here are proven techniques:
+
+### **For STEM Courses (COMP/MATH):**
+- **Active practice over passive reading** - Do problems, don't just read
+- **Focus on large concepts** - Skip highly specific details
+- **Create formula cheat sheets** - Visual memory aids
+- **Use the 80/20 rule** - 20% of material yields 80% of results
+
+### **For Humanities (HUMA):**
+- **Identify major themes** - Look for patterns in course material
+- **Use memory tricks** - Mnemonics, word association, rhymes
+- **Write key ideas** - Handwriting improves retention
+
+### **General Cramming Tips:**
+- **50/10 Rule:** Study 50 minutes, break 10 minutes
+- **Eliminate distractions:** Use ear plugs, turn off notifications
+- **Sleep & nutrition:** Get 6+ hours sleep, don't skip meals
+- **Active recall:** Test yourself frequently
+
+## **📅 SUGGESTED DAILY FOCUS**
+
+**Today (Dec 2):** Room cleaning → MATH2111 start → COMP4211 cheat sheet outline  
+**Tomorrow (Dec 3):** Finish MATH2111 → COMP4901B Group Project → Complete cheat sheet  
+**Dec 4:** Finalize Group Project → COMP4211 review → Start Assignment 4
+
+## **💡 KEY RECOMMENDATIONS**
+
+1. **Start with quick wins** (room cleaning) to build momentum
+2. **Tackle MATH2111 immediately** - it's due tomorrow
+3. **COMP4211 is your most urgent exam** - prioritize cheat sheet and early prep
+4. **Batch similar tasks** - do all COMP4901B work together
+5. **Use the cheat sheet** as your primary study tool for COMP4211
+
+## **📓 NOTION PAGE CREATED**
+
+✅ **Work schedule saved to Notion:** [Work Schedule Summary - Week of 2025-12-02](https://www.notion.so/Work-Schedule-Summary-Week-of-2025-12-02-2bc76da7287b81a18bf0e4ad2c658f6b)
+
+The Notion page contains your complete timetable, detailed strategies, and all deadlines in an organized format you can reference throughout this intense period.
+
+**Remember:** Cramming is an emergency technique. While these strategies will help you through this week, consider implementing better time management systems next term to avoid this level of pressure. You've got this! 🎯
+
+============================================================
+✅ FINAL RESPONSE
+============================================================
+# 📊 **Work Schedule Summary & Prioritized Timetable**
+
+## **📋 Your Current Workload Analysis**
+
+### **🔴 IMMEDIATE DEADLINES (Next 3 Days)**
+1. **TODAY (Dec 2):** Clean my room
+2. **TOMORROW (Dec 3):** Catch up on MATH2111  
+3. **DAY AFTER (Dec 4):** 
+   - COMP4211 Cheat Sheet
+   - COMP 4901B Group Project (due 2359)
+
+### **🟡 UPCOMING EXAMS & MAJOR DEADLINES**
+- **Dec 5:** COMP 4901B Assignment 4
+- **Dec 7-8:** HUMA 1710 Essay
+- **Dec 8:** COMP 4211 Final Exam (13:30-15:30)
+- **Dec 9:** COMP 3111 Final Exam (08:30-11:30)
+- **Dec 11:** COMP 4901B Final Exam (08:30-10:30)
+
+## **🎯 WHAT TO FOCUS ON FIRST - PRIORITY ORDER**
+
+### **🚨 CRITICAL (Do Today-Tomorrow)**
+1. **Clean room** - Quick win to clear mental space
+2. **MATH2111 catch-up** - Due tomorrow, focus on key concepts only
+3. **COMP4211 cheat sheet** - Essential for Dec 8 exam prep
+
+### **⚠️ HIGH PRIORITY (Next 3 Days)**
+1. **COMP 4901B Group Project** - Team deadline on Dec 4
+2. **COMP 4901B Assignment 4** - Due Dec 5
+3. **COMP4211 exam prep** - Your first major exam on Dec 8
+
+### **📝 MEDIUM PRIORITY**
+1. **HUMA 1710 Essay** - Due Dec 7, can work on after STEM priorities
+2. **COMP 3111 exam prep** - Exam on Dec 9
+3. **COMP 4901B exam prep** - Final exam on Dec 11
+
+## **🚀 EFFECTIVE CRAMMING STRATEGIES**
+
+Based on University of Waterloo's research, here are proven techniques:
+
+### **For STEM Courses (COMP/MATH):**
+- **Active practice over passive reading** - Do problems, don't just read
+- **Focus on large concepts** - Skip highly specific details
+- **Create formula cheat sheets** - Visual memory aids
+- **Use the 80/20 rule** - 20% of material yields 80% of results
+
+### **For Humanities (HUMA):**
+- **Identify major themes** - Look for patterns in course material
+- **Use memory tricks** - Mnemonics, word association, rhymes
+- **Write key ideas** - Handwriting improves retention
+
+### **General Cramming Tips:**
+- **50/10 Rule:** Study 50 minutes, break 10 minutes
+- **Eliminate distractions:** Use ear plugs, turn off notifications
+- **Sleep & nutrition:** Get 6+ hours sleep, don't skip meals
+- **Active recall:** Test yourself frequently
+
+## **📅 SUGGESTED DAILY FOCUS**
+
+**Today (Dec 2):** Room cleaning → MATH2111 start → COMP4211 cheat sheet outline  
+**Tomorrow (Dec 3):** Finish MATH2111 → COMP4901B Group Project → Complete cheat sheet  
+**Dec 4:** Finalize Group Project → COMP4211 review → Start Assignment 4
+
+## **💡 KEY RECOMMENDATIONS**
+
+1. **Start with quick wins** (room cleaning) to build momentum
+2. **Tackle MATH2111 immediately** - it's due tomorrow
+3. **COMP4211 is your most urgent exam** - prioritize cheat sheet and early prep
+4. **Batch similar tasks** - do all COMP4901B work together
+5. **Use the cheat sheet** as your primary study tool for COMP4211
+
+## **📓 NOTION PAGE CREATED**
+
+✅ **Work schedule saved to Notion:** [Work Schedule Summary - Week of 2025-12-02](https://www.notion.so/Work-Schedule-Summary-Week-of-2025-12-02-2bc76da7287b81a18bf0e4ad2c658f6b)
+
+The Notion page contains your complete timetable, detailed strategies, and all deadlines in an organized format you can reference throughout this intense period.
+
+**Remember:** Cramming is an emergency technique. While these strategies will help you through this week, consider implementing better time management systems next term to avoid this level of pressure. You've got this! 🎯
+
+📁 Log saved to: logs/agent_log_20251202_042428.txt

@@ -1,0 +1,15 @@
+# Core Dependencies
+openai>=1.0.0
+requests>=2.28.0
+python-dotenv
+
+# Web content extraction for browsing tool
+trafilatura>=2.0.0
+
+# Personal Assistant Agent Tools
+newsapi-python          # Daily news retrieval
+fast-flights            # Flight search via Google Flights
+googlemaps              # Hotel/places search via Google Maps
+notion-client           # Create summary pages in Notion
+gcsa                    # Google Calendar events
+todoist-api-python      # Todoist tasks retrieval

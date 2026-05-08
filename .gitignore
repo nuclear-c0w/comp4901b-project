@@ -1,0 +1,12 @@
+__pycache__
+*.pt
+wandb/
+checkpoints.
+.env
+.credentials/
+.github/
+agentplan.md
+plan.md
+report/
+results/
+data/
